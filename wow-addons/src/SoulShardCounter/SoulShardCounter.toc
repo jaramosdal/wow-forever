@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: SoulShardCounter
+## Notes: Displays your Soul Shard count below the Player Frame (Warlock only).
+## Notes-esES: Muestra el contador de Fragmentos de alma debajo del marco del jugador (solo brujos).
+## Notes-esMX: Muestra el contador de Fragmentos de alma debajo del marco del jugador (solo brujos).
+## Author: Javi
+## Version: 0.1.0
+## SavedVariables: SoulShardCounterDB
+
+Locales\enUS.lua
+Locales\esES.lua
+Config.lua
+Core.lua
