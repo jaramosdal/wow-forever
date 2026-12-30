@@ -1,0 +1,18 @@
+## Interface: 16001
+## AllowLoadGameType: camelot
+## Title: Dungeon Quest Sharer
+## Notes: Muestra misiones de mazmorra compartibles de tus compañeros de grupo y permite solicitarlas por susurro.
+## Author: User
+## Version: 0.1.0
+## OptionalDeps: Questie, QuestieDB
+## SavedVariables: DungeonQuestSharerDB
+
+Compat.lua
+Locale.lua
+Data\Dungeons.lua
+Core.lua
+Comms.lua
+QuestieBridge.lua
+Whisper.lua
+UI\ContextMenu.lua
+UI\MainFrame.lua
